@@ -1,4 +1,4 @@
-<h1>Hey, I'm Lauryn! <br/><a href="https://github.com/iauryn">Cybersecurity Student</a>, <a href="https://www.linkedin.com/in/laurynmisurella/">Aspiring Ethical Hacker</a> 
+<h1>Hey, I'm Lauryn! <br/><a href="https://github.com/iauryn">Cybersecurity Student</a>, and <a href="https://www.linkedin.com/in/laurynmisurella/">Aspiring Ethical Hacker</a> 
   
 <h2>👩‍💻 Cybersecurity Projects:</h2>
 
