@@ -2,8 +2,8 @@
   
 <h2>👩‍💻 Cybersecurity Projects:</h2>
 
-- <b>Temporary Link</b>
-  - [Temporary Link](https://www.youtube.com/watch?v=dQw4w9WgXcQ)
+- <b>SOC, Threat Detection & Penetration Testing Homelab</b>
+  - [Homelab](https://github.com/Iauryn/Homelab)
 <!--
 **Iauryn/iauryn** is a ✨ _special_ ✨ repository because its `README.md` (this file) appears on your GitHub profile.
 
