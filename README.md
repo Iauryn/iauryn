@@ -2,8 +2,11 @@
   
 <h2>👩‍💻 Cybersecurity Projects:</h2>
 
-- <b>SOC, Threat Detection & Penetration Testing Homelab</b>
+- <b>Homelab | Security Operations, Threat Detection & Penetration Testing</b>
   - [Documentation](https://github.com/Iauryn/Homelab)
+
+- <b> Honeypot | Threat Capture & Containment</b>
+  - [Documentation](https://github.com/Iauryn/Honeypot)
 <!--
 **Iauryn/iauryn** is a ✨ _special_ ✨ repository because its `README.md` (this file) appears on your GitHub profile.
 
