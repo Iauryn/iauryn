@@ -15,7 +15,10 @@
   - [Documentation To Be Released]
 
 - <b>Hardware Monitoring System | Full Stack Infrastructure Observability</b>
-  - [Documentation To Be Released] 
+  - [Documentation To Be Released]
+
+- <b>Network Vulnerability Assesement | Network Attack Surface & Perimeter Security Audit</b>
+  - [Documentation To Be Released]
 <!--
 **Iauryn/iauryn** is a ✨ _special_ ✨ repository because its `README.md` (this file) appears on your GitHub profile.
 
