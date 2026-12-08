@@ -18,7 +18,7 @@
   - [Documentation To Be Released]
 
 - <b>Network Vulnerability Assesement | Network Attack Surface & Perimeter Security Audit</b>
-  - [Documentation To Be Released]
+  - [Documentation](https://github.com/Iauryn/Network-Vulnerability-Assesement)
 <!--
 **Iauryn/iauryn** is a ✨ _special_ ✨ repository because its `README.md` (this file) appears on your GitHub profile.
 
