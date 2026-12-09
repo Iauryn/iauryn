@@ -5,7 +5,7 @@
 - <b>Homelab | Security Operations, Threat Detection & Penetration Testing</b>
   - [Documentation](https://github.com/Iauryn/Homelab)
 
- - <b>SIEM & XDR | Centralized Threat Detection & Endpoint Monitoring</b>
+- <b>SIEM & XDR | Centralized Threat Detection & Endpoint Monitoring</b>
   - [Documentation](https://github.com/Iauryn/SIEM-XDR)
 
 - <b>Network Security Architecture | Zero-Trust Segmentation & MFA</b>
