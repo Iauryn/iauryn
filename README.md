@@ -5,16 +5,19 @@
 - <b>Homelab | Security Operations, Threat Detection & Penetration Testing</b>
   - [Documentation](https://github.com/Iauryn/Homelab)
 
+ - <b>SIEM & XDR | Centralized Threat Detection & Endpoint Monitoring</b>
+  - [Documentation](https://github.com/Iauryn/SIEM-XDR)
+
+- <b>Network Security Architecture | Zero-Trust Segmentation & MFA</b>
+  - [Documentation To Be Released]
+
 - <b>Honeypot | Threat Capture & Containment</b>
   - [Documentation](https://github.com/Iauryn/Honeypot)
 
-- <b>SIEM & XDR | Centralized Threat Detection & Endpoint Monitoring</b>
-  - [Documentation](https://github.com/Iauryn/SIEM-XDR)
-
-- <b>OWASP Juiceshop | Vulnerable Web-Application Pentesting Environment</b>
+- <b>Hardware Monitoring System | Full Stack Infrastructure Observability</b>
   - [Documentation To Be Released]
 
-- <b>Hardware Monitoring System | Full Stack Infrastructure Observability</b>
+- <b>OWASP Juiceshop | Vulnerable Web-Application Pentesting Environment</b>
   - [Documentation To Be Released]
 
 - <b>Network Vulnerability Assesement | Network Attack Surface & Perimeter Security Audit</b>
