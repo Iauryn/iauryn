@@ -9,7 +9,7 @@
   - [Documentation](https://github.com/Iauryn/Honeypot)
 
 - <b>SIEM & XDR | Centralized Threat Detection & Endpoint Monitoring</b>
-  - [Documentation To Be Released]
+  - [Documentation](https://github.com/Iauryn/SIEM-XDR)
 
 - <b>OWASP Juiceshop | Vulnerable Web-Application Pentesting Environment</b>
   - [Documentation To Be Released]
